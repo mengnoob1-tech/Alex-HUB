@@ -1,9 +1,3 @@
 {
-  "users": {
-    "sato12m": {
-      "username": "SATO12M",
-      "status": "active",
-      "createdAt": "2026-12-13T09:52:46.279Z"
-    }
-  }
+  "users": {}
 }
