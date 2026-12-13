@@ -1,1 +1,10 @@
-{string.char(117,115,101,114,115):{}}
+
+{
+  "users": {
+    "sato12m": {
+      "username": "SATO12M",
+      "status": "active",
+      "createdAt": "2026-12-13T00:00:00.000Z"
+    }
+  }
+}
