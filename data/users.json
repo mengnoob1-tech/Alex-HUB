@@ -1,49 +1,53 @@
-{
-  "users": {
-    "sanny00504": {
-      "username": "Sanny00504",
-      "status": "banned",
-      "createdAt": "2026-12-13T10:09:57.824Z"
-    },
-    "ton_ton888888": {
-      "username": "TON_TON888888",
-      "status": "banned",
-      "createdAt": "2026-12-13T10:10:14.072Z"
-    },
-    "ting16296": {
-      "username": "Ting16296",
-      "status": "active",
-      "createdAt": "2026-12-13T10:11:24.826Z"
-    },
-    "sato12m": {
-      "username": "SATO12M",
-      "status": "active",
-      "createdAt": "2026-12-13T10:31:36.864Z"
+      "createdAt": "2026-12-13T10:31:36.864Z",
+      "scripts": {
+        "MiningBot": true,
+        "Alex-HUB": true
+      }
     },
     "pr1mej0e": {
       "username": "pr1mej0e",
       "status": "banned",
-      "createdAt": "2026-12-13T11:23:35.773Z"
+      "createdAt": "2026-12-13T11:23:35.773Z",
+      "scripts": {
+        "MiningBot": true,
+        "Alex-HUB": true
+      }
     },
     "mikuuu806": {
       "username": "mikuuu806",
       "status": "banned",
-      "createdAt": "2026-12-13T13:26:32.061Z"
+      "createdAt": "2026-12-13T13:26:32.061Z",
+      "scripts": {
+        "MiningBot": true,
+        "Alex-HUB": true
+      }
     },
     "ahmok097": {
       "username": "Ahmok097",
       "status": "banned",
-      "createdAt": "2026-12-13T13:41:16.902Z"
+      "createdAt": "2026-12-13T13:41:16.902Z",
+      "scripts": {
+        "MiningBot": true,
+        "Alex-HUB": true
+      }
     },
     "garnjeremy": {
       "username": "Garnjeremy",
       "status": "banned",
-      "createdAt": "2026-12-14T18:04:01.935Z"
+      "createdAt": "2026-12-14T18:04:01.935Z",
+      "scripts": {
+        "MiningBot": true,
+        "Alex-HUB": true
+      }
     },
     "sovannrong4": {
       "username": "Sovannrong4",
       "status": "active",
-      "createdAt": "2026-12-15T08:21:55.924Z"
+      "createdAt": "2026-12-15T08:21:55.924Z",
+      "scripts": {
+        "MiningBot": true,
+        "Alex-HUB": true
+      }
     }
   }
 }
