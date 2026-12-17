@@ -116,6 +116,15 @@
         "MiningBot": true,
         "Alex-HUB": false
       }
+    },
+    "ertyuiop12334556": {
+      "username": "ertyuiop12334556",
+      "status": "active",
+      "createdAt": "2026-12-17T09:37:01.052Z",
+      "scripts": {
+        "MiningBot": true,
+        "Alex-HUB": true
+      }
     }
   }
 }
