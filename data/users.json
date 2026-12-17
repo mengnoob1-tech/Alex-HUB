@@ -107,6 +107,15 @@
         "MiningBot": true,
         "Alex-HUB": true
       }
+    },
+    "majun652": {
+      "username": "MaJun652",
+      "status": "active",
+      "createdAt": "2026-12-17T05:52:54.957Z",
+      "scripts": {
+        "MiningBot": true,
+        "Alex-HUB": true
+      }
     }
   }
 }
