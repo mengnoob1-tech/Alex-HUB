@@ -98,6 +98,15 @@
         "MiningBot": true,
         "Alex-HUB": true
       }
+    },
+    "knhklgnas": {
+      "username": "Knhklgnas",
+      "status": "active",
+      "createdAt": "2026-12-17T05:51:02.220Z",
+      "scripts": {
+        "MiningBot": true,
+        "Alex-HUB": true
+      }
     }
   }
 }
