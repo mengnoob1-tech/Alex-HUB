@@ -89,6 +89,15 @@
         "MiningBot": true,
         "Alex-HUB": true
       }
+    },
+    "tanjiro1216817": {
+      "username": "Tanjiro1216817",
+      "status": "active",
+      "createdAt": "2026-12-17T05:01:46.388Z",
+      "scripts": {
+        "MiningBot": true,
+        "Alex-HUB": true
+      }
     }
   }
 }
