@@ -95,7 +95,7 @@
       "status": "active",
       "createdAt": "2026-12-17T05:01:46.388Z",
       "scripts": {
-        "MiningBot": false,
+        "MiningBot": true,
         "Alex-HUB": true
       }
     },
